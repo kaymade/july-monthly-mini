@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>July Build Board</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+<header>
+    <h1>July Build Board</h1>
+    <h2>Pick a tiny tool. Build it. Share your progress.</h2>
+    <p class="subtitle">A Syntax Studio mini challenge hub for choosing project ideas, tracking progress, and finishing one small useful thing by the end of July 2026.</p>
+
+    <div class="nav-bar">
+        <nav>
+            <a class="nav-button" href="#choose-challenge">Choose My Challenge</a>
+            <a class="nav-button" href="#browse-ideas">Browse Ideas</a>
+            <a class="nav-button" href="#copy-project-plan">Copy Project Plan</a>
+        </nav>
+    </div>
+</header>
+
+<main>
+
+    <section class="countdown-section">
+        <h2 class="deadline-text">Challenge Deadline</h2>
+
+        <div class="countdown-card">
+            <p class="days-left">Days Left:</p>
+            <p class="countdown-number" id="countdown-number">---</p>
+        </div>
+    </section>
+
+    <div class="grid-one">
+        <section class="how-it-works">
+            <h2>How It Works</h2>
+        
+            <div class="steps">
+                <div>
+                    <h3>1. Pick</h3>
+                    <p>Choose one small tool, feature, script, or app idea.</p>
+                </div>
+
+                <div>
+                    <h3>2. Build</h3>
+                    <p>Create a simple version first, then add one improvement if you have time.</p>
+                </div>
+
+                <div>
+                    <h3>3. Share</h3>
+                    <p>Post progress updates and share your finished project with the server.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="choose-challenge" class="challenge-picker">
+            <h2>Choose My Challenge</h2>
+            <p class="challenge-text">Not sure what to build? Click the button and get a tiny random tool idea.</p>
+
+            <button type="button" id="get-idea-button">Give Me an Idea</button>
+
+            <div class="random-idea-card" id="random-idea-card">
+                <h3>Your challenge will appear below:</h3>
+                <p>Click the button to get a project idea.</p>
+            </div>
+        </section>
+    </div>
+
+    <section id="browse-ideas" class="project-ideas">
+
+        <h2>Project Ideas</h2>
+
+        <div class="filter-buttons">
+            <button type="button" class="all-button is-active" data-filter="all">All</button>
+            <button type="button" class="beginner-button" data-filter="beginner">Beginner</button>
+            <button type="button" class="intermediate-button" data-filter="intermediate">Intermediate</button>
+            <button type="button" class="advanced-button" data-filter="advanced">Advanced</button>
+        </div>
+
+        <div class="project-card-grid">
+
+            <div class="project-card" data-difficulty="beginner">
+                <h3>Character Counter</h3>
+                <span class="beginner">Difficulty: Beginner</span>
+                <p>Description: Build a tiny tool that counts characters, words, or sentences from user input.</p>
+                <p>Suggested Feature(s): Live character count</p>
+                <p>Stretch Goal: Add reading time or word limits</p>
+            </div>
+
+            <div class="project-card" data-difficulty="beginner">
+                <h3>Tip Calculator</h3>
+                <span class="beginner">Difficulty: Beginner</span>
+                <p>Description: Build a small tool that calculates tip amount and total bill from a user's input.</p>
+                <p>Suggested Feature(s): Tip percentage buttons</p>
+                <p>Stretch Goal: Split the total between multiple people</p>
+            </div>
+
+            <div class="project-card" data-difficulty="beginner">
+                <h3>Habit Tracker</h3>
+                <span class="beginner">Difficulty: Beginner</span>
+                <p>Description: Build a tiny tool that lets users mark off one simple habit each day.</p>
+                <p>Suggested Feature(s): Checkbox tracking for daily progress</p>
+                <p>Stretch Goal: Save progress with local storage</p>
+            </div>
+
+            <div class="project-card" data-difficulty="beginner">
+                <h3>Study Timer</h3>
+                <span class="beginner">Difficulty: Beginner</span>
+                <p>Description: Create a simple timer for focused study or coding sessions.</p>
+                <p>Suggested Feature(s): Start, pause, and/or reset buttons</p>
+                <p>Stretch Goal: Save completed sessions</p>
+            </div>
+
+            <div class="project-card" data-difficulty="intermediate">
+                <h3>Color Palette Generator</h3>
+                <span class="intermediate">Difficulty: Intermediate</span>
+                <p>Description: Generate a small color palette for websites, themes, or design projects.</p>
+                <p>Suggested Feature(s): Random color buttons</p>
+                <p>Stretch Goal: Copy hex codes to clipboard</p>
+            </div>
+
+            <div class="project-card" data-difficulty="intermediate">
+                <h3>Markdown Preview Card</h3>
+                <span class="intermediate">Difficulty: Intermediate</span>
+                <p>Description: Let users type simple markdown-style text and preview how it might look.</p>
+                <p>Suggested Feature(s): Real-time preview</p>
+                <p>Stretch Goal: Add buttons for headings, bold, and lists</p>
+            </div>
+
+            <div class="project-card" data-difficulty="intermediate">
+                <h3>Bug Tracker</h3>
+                <span class="intermediate">Difficulty: Intermediate</span>
+                <p>Description: Create a small board for logging bugs, fixes, and project notes.</p>
+                <p>Suggested Feature(s): Add, edit, and delete bug reports</p>
+                <p>Stretch Goal: Save bugs with local storage</p>
+            </div>
+
+            <div class="project-card" data-difficulty="intermediate">
+                <h3>Theme Preview Card</h3>
+                <span class="intermediate">Difficulty: Intermediate</span>
+                <p>Description: Build a preview card that lets users test colors, fonts, and button styles.</p>
+                <p>Suggested Feature(s): Change theme colors</p>
+                <p>Stretch Goal: Save favorite theme settings</p>
+            </div>
+
+            <div class="project-card" data-difficulty="advanced">
+                <h3>Code Snippet Organizer</h3>
+                <span class="advanced">Difficulty: Advanced</span>
+                <p>Description: Create a tool for storing small code snippets by language or topic.</p>
+                <p>Suggested Feature(s): Add, edit, and delete snippets</p>
+                <p>Stretch Goal: Save snippets with local storage</p>
+            </div>
+
+            <div class="project-card" data-difficulty="advanced">
+                <h3>Habit Analytics Dashboard</h3>
+                <span class="advanced">Difficulty: Advanced</span>
+                <p>Description: Create a dashboard that tracks habit streaks, completions, and simple progress insights over time.</p>
+                <p>Suggested Feature(s): Charts or summary stats</p>
+                <p>Stretch Goal: Save and compare multiple habits with local storage</p>
+            </div>
+
+            <div class="project-card" data-difficulty="advanced">
+                <h3>Tiny API Project</h3>
+                <span class="advanced">Difficulty: Advanced</span>
+                <p>Description: Build a small API that provides basic functionality for a specific task.</p>
+                <p>Suggested Feature(s): Create, read, update, and delete operations</p>
+                <p>Stretch Goal: Implement authentication and authorization</p>
+            </div>
+
+            <div class="project-card" data-difficulty="advanced">
+                <h3>Discord Bot Command Planner</h3>
+                <span class="advanced">Difficulty: Advanced</span>
+                <p>Description: Create a planner for designing small Discord bot commands.</p>
+                <p>Suggested Feature(s): Command name, input, output, and permission fields</p>
+                <p>Stretch Goal: Export the command plan as text</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <div class="grid-two">
+        <section id="copy-project-plan" class="project-planner-template">
+            <h2>Monthly Mini Challenge Post Template</h2>
+            <div class="project-planning-template">
+                <p><strong>Project Name:</strong></p>
+                <p><strong>Difficulty:</strong></p>
+                <p><strong>What tiny problem does it solve?</strong></p>
+                <p><strong>Who is it for?</strong></p>
+                <p><strong>Main feature:</strong></p>
+                <p><strong>Stretch features:</strong></p>
+                <p><strong>What I need to learn:</strong></p>
+                <p><strong>Progress update:</strong></p>
+                <p><strong>Final link or screenshot:</strong></p>
+            </div>
+        </section>
+
+        <section class="project-planner-example">
+            <h2>Monthly Mini Challenge Post Example</h2>
+            <div class="example-mini-post">
+                <h3 class="example">Svetlana's July 2026 Monthly Mini Challenge</h3>
+                <p><strong>Project Name:</strong> July Build Board</p>
+                <p><strong>Difficulty:</strong> Intermediate</p>
+                <p><strong>What tiny problem does it solve?</strong> It helps Syntax Studio members choose a tiny tool idea, understand the challenge, and track their progress.</p>
+                <p><strong>Who is it for?</strong> Members participating in the July Mini Challenge.</p>
+                <p><strong>Main feature:</strong> Browse, filter, and randomly choose tiny tool ideas.</p>
+                <p><strong>Stretch features:</strong> Add a countdown, saved checklist progress, and local storage for the selected idea.</p>
+                <p><strong>What I need to learn:</strong> DOM events, filtering cards, updating page content, countdown logic, and local storage.</p>
+                <p><strong>Progress update:</strong> I have built the HTML structure and planned the main sections.</p>
+                <p><strong>Final link or screenshot:</strong></p>
+                <a class="view-project" href=https://kaymade.github.io/july-2026-monthly-mini/>View Project Here</a>
+            </div>
+        </section>
+
+        <section class="progress-checklist">
+            <h2>Build Progress Checklist</h2>
+            <p class="subheading">Use this as a simple guide from idea to finished project.</p>
+
+            <div class="checklist">
+                <label class="check-row">
+                    <input type="checkbox" id="check-idea">
+                    <span class="checkmark"></span>
+                    <span>Pick a project idea</span>
+                </label>
+                <label class="check-row">
+                    <input type="checkbox" id="check-difficulty">
+                    <span class="checkmark"></span>
+                    <span>Choose a difficulty level</span>
+                </label>
+                <label class="check-row">
+                    <input type="checkbox" id="check-feature">
+                    <span class="checkmark"></span>
+                    <span>Plan the main feature</span>
+                </label>
+                <label class="check-row">
+                    <input type="checkbox" id="check-build">
+                    <span class="checkmark"></span>
+                    <span>Build the first version</span>
+                </label>
+                <label class="check-row">
+                    <input type="checkbox" id="check-improve">
+                    <span class="checkmark"></span>
+                    <span>Add one improvement</span>
+                </label>
+                <label class="check-row">
+                    <input type="checkbox" id="check-test">
+                    <span class="checkmark"></span>
+                    <span>Test the project</span>
+                </label>
+                <label class="check-row">
+                    <input type="checkbox" id="check-share">
+                    <span class="checkmark"></span>
+                    <span>Share a progress update</span>
+                </label>
+                <label class="check-row">
+                    <input type="checkbox" id="check-showcase">
+                    <span class="checkmark"></span>
+                    <span>Post the finished project in project showcase</span>
+                </label>
+            </div>
+        </section>
+    </div>
+
+</main>
+
+<footer>
+    <p>Built for the Syntax Studio July 2026 Mini Challenge.</p>
+</footer>
+
+</body>
